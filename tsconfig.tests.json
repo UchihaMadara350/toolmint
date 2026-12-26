@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "declaration": false,
+    "incremental": false,
+    "lib": [
+      "es2022"
+    ],
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "outDir": "/tmp/toolmint-tests",
+    "plugins": [],
+    "rootDir": ".",
+    "sourceMap": false,
+    "target": "ES2022",
+    "types": [
+      "node"
+    ]
+  },
+  "extends": "./tsconfig.json",
+  "include": [
+    "tests/**/*.ts",
+    "lib/gst.ts",
+    "lib/compound.ts",
+    "lib/bmr.ts",
+    "lib/hash.ts",
+    "lib/url-codec.ts",
+    "lib/jwt.ts",
+    "lib/lorem.ts",
+    "lib/regex-test.ts",
+    "lib/finance-extra.ts",
+    "lib/date-tools.ts",
+    "lib/text-tools.ts",
+    "lib/random-tools.ts",
+    "lib/markdown-sanitize.ts"
+  ]
+}
