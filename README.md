@@ -1,4 +1,4 @@
-# ToolMint 🛠️
+# ToolMint — 38 Free Online Tools (Calculators, Converters & Generators)
 
 **Live:** https://toolmint-tools.vercel.app
 
@@ -68,3 +68,17 @@ so English-language tools with global appeal help.
   quality gate and must stay green.
 - Passwords are generated with `crypto.getRandomValues` — never sent anywhere.
 - Nothing you type into any tool is uploaded or stored.
+
+## More free tools (Mint family)
+
+- [PDFMint](https://pdfmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/pdfmint)
+- [PixelMint](https://pixelmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/pixelmint)
+- [ClipMint](https://clipmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/clipmint)
+
+## Author
+
+Built by [Rishi Bapna](https://my-portfolio-nine-eta-65.vercel.app).
+
+---
+
+⭐ **Star this repo if it helped you** — it helps others find free, private, no-signup tools.
